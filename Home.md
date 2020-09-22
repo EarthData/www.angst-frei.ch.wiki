@@ -10,7 +10,12 @@ Welcome to the www.angst-frei.ch wiki!
  * Events befüllen
  * Rechtliches ordnen
  * Gesichter nachtragen
+ 
+# Aufgaben mit (im Moment) niedriger Priorität
 
+ * Flyer
+ * Kleber
+ * Merch
 
 
 
