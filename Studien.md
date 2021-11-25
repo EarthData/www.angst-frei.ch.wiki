@@ -25,33 +25,3 @@
 |2021-10-29|Übertragung in der Gemeinschaft und Kinetik der Viruslast der SARS-CoV-2 delta (B.1.617.2)-Variante bei geimpften und ungeimpften Personen im Vereinigten Königreich: eine prospektive Längsschnitt-Kohortenstudie|Community transmission and viral load kinetics of the SARS-CoV-2 delta (B.1.617.2) variant in vaccinated and unvaccinated individuals in the UK: a prospective, longitudinal, cohort study|Virus|
 |2021-11-08|StudientAbstract 10712: Mrna COVID-Impfstoffe erhöhen drastisch die Entzündungsmarker im Endothel und das ACS-Risiko, gemessen mit dem PULS-Herztest: eine Warnungitel|Abstract 10712: Mrna COVID Vaccines Dramatically Increase Endothelial Inflammatory Markers and ACS Risk as Measured by the PULS Cardiac Test: a Warning|Vaccines|
 |2021-11-10|Vorhandene polymerase-spezifische T-Zellen vermehren sich bei abortivem seronegativem SARS-CoV-2|Pre-existing polymerase-specific T cells expand in abortive seronegative SARS-CoV-2|Immunity|
-
-# ToDo Studien
-
-https://onlinelibrary.wiley.com/doi/10.1111/ane.13550?fbclid=IwAR3kOE_Q5dV-t8FoHxFeP5ttjJvv_EwhOtpLVgEPKZT_hYwZXqF7OH3jsI0
-
-[2] http://mr.crossref.org/iPage?doi=10.6061%2Fclinics%2F2021%2Fe3286
-
-[3] https://www.sciencedirect.com/science/article/pii/S0303846721004169?via%3Dihub
-
-[4] https://onlinelibrary.wiley.com/doi/10.1111/ane.13451
-
-[5] www.cureus.com/articles/63667-sars-cov-2-vaccination-induced-transverse-myelitis
-
-www.mdpi.com/2076-393X/9/9/1008
-
-www.rcpjournals.org/content/clinmedicine/21/5/e535
-
-www.clinicalimaging.org/article/S0899-7071(21)00355-7/fulltext
-
-www.clinicalimaging.org/article/S0899-7071(21)00355-7/fulltext
-
-https://link.springer.com/article/10.1007%2Fs00415-021-10785-2
-
-https://linkinghub.elsevier.com/retrieve/pii/S0165572821002137
-
-…
-
-
-
-
