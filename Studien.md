@@ -3,7 +3,7 @@
 
 |Datum|Titel|Title|Kategorie|
 |-----|-----|-----|---------|
-|2021-10-08|Kreuzreaktive CD4+ T-Zellen verstärken die SARS-CoV-2-Immunantwort bei Infektion und Impfung|Cross-reactive CD4+ T cells enhance SARS-CoV-2 immune responses upon infection and vaccination|Immunity|
+|2020-09-30|Von SARS-CoV-2 abgeleitete Peptide definieren heterologe und COVID-19-induzierte T-Zell-Erkennung|SARS-CoV-2-derived peptides define heterologous and COVID-19-induced T cell recognition|Immunity|
 |2021-10-25|Wirksamkeit der Covid-19-Impfung gegen das Risiko einer symptomatischen Infektion, eines Krankenhausaufenthalts und des Todes bis zu 9 Monaten: Eine schwedische Kohortenstudie an der Gesamtbevölkerung|Effectiveness of Covid-19 Vaccination Against Risk of Symptomatic Infection, Hospitalization, and Death Up to 9 Months: A Swedish Total-Population Cohort Study|Vaccines|
 |2021-06-24|Vitamin-D-Supplementierung und klinische Ergebnisse bei COVID-19: eine systematische Überprüfung und Meta-Analyse|Vitamin D supplementation and clinical outcomes in COVID-19: a systematic review and meta-analysis|Therapeutics|
 |2021-10-13|SARS-CoV-2-Spike beeinträchtigt DNA-Schadensreparatur und hemmt V(D)J-Rekombination in vitro|SARS–CoV–2 Spike Impairs DNA Damage Repair and Inhibits V(D)J Recombination In Vitro|Virus|
@@ -24,8 +24,7 @@
 |2021-07-14|SARS-CoV-2-Epitope für menschliche T-Zellen: Adaptive Immunantwort gegen COVID-19|SARS-CoV-2 human T cell epitopes: Adaptive immune response against COVID-19|Immunity|
 |2021-11-10|Vorhandene polymerase-spezifische T-Zellen vermehren sich bei abortivem seronegativem SARS-CoV-2|Pre-existing polymerase-specific T cells expand in abortive seronegative SARS-CoV-2|Immunity|
 |2021-07-28|Ivermectin zur Vorbeugung und Behandlung von COVID-19|Ivermectin for preventing and treating COVID‐19|Therapeutics|
-|2020-09-30|Von SARS-CoV-2 abgeleitete Peptide definieren heterologe und COVID-19-induzierte T-Zell-Erkennung|SARS-CoV-2-derived peptides define heterologous and COVID-19-induced T cell recognition|Immunity|
-
+|2021-10-08|Kreuzreaktive CD4+ T-Zellen verstärken die SARS-CoV-2-Immunantwort bei Infektion und Impfung|Cross-reactive CD4+ T cells enhance SARS-CoV-2 immune responses upon infection and vaccination|Immunity|
 # ToDo Studien
 
 https://onlinelibrary.wiley.com/doi/10.1111/ane.13550?fbclid=IwAR3kOE_Q5dV-t8FoHxFeP5ttjJvv_EwhOtpLVgEPKZT_hYwZXqF7OH3jsI0
